@@ -441,6 +441,17 @@
   }
 }
 
+@utility copy-compact {
+  & p {
+    margin-bottom: 12px;
+    line-height: 1.6;
+  }
+  & h2,
+  & h3 {
+    line-height: 1.25;
+  }
+}
+
 @utility space-section {
   padding-block: var(--section-space);
   @media (max-width: 991px) {

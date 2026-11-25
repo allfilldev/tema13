@@ -83,7 +83,7 @@ export function TeamCard({
             {nama}
           </Link>
         </h3>
-        <span className="-mb-[0.5em] block font-heading text-sm font-medium">{jabatan}</span>
+        <span className="block font-heading text-sm font-medium">{jabatan}</span>
       </div>
     </article>
   );

@@ -4,6 +4,7 @@ import { ArticleDetail } from "@/components/blog/article-detail";
 import { BlogLayout } from "@/components/blog/blog-layout";
 import { PageHero } from "@/components/layout/page-hero";
 import { berita, getBerita, getBeritaBersebelahan } from "@/content/berita";
+import { pageMetadata } from "@/lib/seo";
 
 export function generateStaticParams() {
   return berita.map((item) => ({ slug: item.slug }));
@@ -16,17 +17,21 @@ export async function generateMetadata({
   const artikel = getBerita(slug);
   if (!artikel) return {};
 
-  return {
+  const meta = pageMetadata({
     title: artikel.judul,
     description: artikel.ringkasan,
-    alternates: { canonical: `/berita/${artikel.slug}` },
+    path: `/berita/${artikel.slug}`,
+    image: artikel.gambarBesar,
+    type: "article",
+  });
+
+  return {
+    ...meta,
     openGraph: {
+      ...meta.openGraph,
       type: "article",
-      title: artikel.judul,
-      description: artikel.ringkasan,
       publishedTime: artikel.tanggal,
       authors: [artikel.penulis],
-      images: [artikel.gambarBesar.src],
     },
   };
 }

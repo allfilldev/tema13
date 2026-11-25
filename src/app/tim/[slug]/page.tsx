@@ -7,7 +7,7 @@ import { TeamFormSection } from "@/components/team/team-form-section";
 import { TeamProfile } from "@/components/team/team-profile";
 import { siteConfig } from "@/config/site";
 import { getAnggotaTim, tim } from "@/content/tim";
-import { absoluteUrl } from "@/lib/seo";
+import { absoluteUrl, pageMetadata } from "@/lib/seo";
 
 export function generateStaticParams() {
   return tim.map((anggota) => ({ slug: anggota.slug }));
@@ -20,11 +20,12 @@ export async function generateMetadata({
   const anggota = getAnggotaTim(slug);
   if (!anggota) return {};
 
-  return {
+  return pageMetadata({
     title: `${anggota.nama}, ${anggota.jabatan}`,
     description: anggota.bio[0],
-    alternates: { canonical: `/tim/${anggota.slug}` },
-  };
+    path: `/tim/${anggota.slug}`,
+    image: anggota.fotoProfil,
+  });
 }
 
 export default async function ProfilTim({ params }: PageProps<"/tim/[slug]">) {

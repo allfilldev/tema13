@@ -7,7 +7,7 @@ import { ServiceDetailContent } from "@/components/service/service-detail-conten
 import { ServiceSidebar } from "@/components/service/service-sidebar";
 import { siteConfig } from "@/config/site";
 import { getLayanan, layanan } from "@/content/layanan";
-import { absoluteUrl } from "@/lib/seo";
+import { absoluteUrl, pageMetadata } from "@/lib/seo";
 
 export function generateStaticParams() {
   return layanan.map((item) => ({ slug: item.slug }));
@@ -20,11 +20,12 @@ export async function generateMetadata({
   const item = getLayanan(slug);
   if (!item) return {};
 
-  return {
+  return pageMetadata({
     title: item.judul,
     description: item.ringkasan,
-    alternates: { canonical: `/layanan/${item.slug}` },
-  };
+    path: `/layanan/${item.slug}`,
+    image: item.gambarDetail,
+  });
 }
 
 export default async function DetailLayanan({ params }: PageProps<"/layanan/[slug]">) {

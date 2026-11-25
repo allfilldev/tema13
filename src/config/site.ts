@@ -1,6 +1,8 @@
 export const siteConfig = {
   name: "Bangun Cipta",
   tagline: "Arsitek & Kontraktor",
+  homeTitle: "Bangun Cipta - Arsitek & Kontraktor Rumah, Ruko, dan Gedung",
+  themeColor: "#0162ca",
   description:
     "Bangun Cipta adalah arsitek dan kontraktor yang merancang dan membangun rumah, ruko, dan gedung dengan anggaran jelas, jadwal tepat, dan kualitas terjaga.",
   language: "id",
@@ -62,12 +64,12 @@ export const sitePages = [
     path: "/berita",
     title: "Berita",
     description:
-      "Artikel, tips, dan kabar terbaru seputar desain, biaya, material, dan perizinan bangunan.",
+      "Artikel, tips, dan kabar terbaru seputar desain, biaya, material, dan perizinan bangunan dari tim Bangun Cipta.",
   },
   {
     path: "/kontak",
     title: "Kontak",
     description:
-      "Hubungi Bangun Cipta untuk konsultasi desain dan bangun, permintaan penawaran, atau survei lokasi.",
+      "Hubungi Bangun Cipta untuk konsultasi desain dan bangun, permintaan penawaran, survei lokasi, atau pertanyaan proyek.",
   },
 ] as const;

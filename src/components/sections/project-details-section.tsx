@@ -51,12 +51,12 @@ export function ProjectDetailsSection({
           />
         </div>
 
-        <div className="mt-[30px]">
-          <h2 className="mb-5 text-[30px] leading-[1.278] max-md:text-[26px]">{proyek.judul}</h2>
+        <div className="copy-compact mt-5">
+          <h2 className="mb-3 text-[30px] leading-[1.278] max-md:text-[26px]">{proyek.judul}</h2>
           {proyek.deskripsi.map((teks) => (
             <p key={teks}>{teks}</p>
           ))}
-          <ul className="mt-[18px] mb-0 grid list-none gap-x-6 gap-y-[30px] p-0 sm:grid-cols-3">
+          <ul className="mt-3 mb-0 grid list-none gap-x-6 gap-y-5 p-0 sm:grid-cols-3">
             {proyek.galeri.map((gambar) => (
               <li key={gambar.src}>
                 <Image
@@ -70,7 +70,7 @@ export function ProjectDetailsSection({
               </li>
             ))}
           </ul>
-          <h3 className="mt-10 text-2xl max-md:text-[22px]">Ringkasan Proyek</h3>
+          <h3 className="mt-6 mb-2.5 text-2xl max-md:text-[22px]">Ringkasan Proyek</h3>
           {proyek.rangkuman.map((teks) => (
             <p key={teks} className="last:mb-0">
               {teks}

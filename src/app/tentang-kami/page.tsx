@@ -14,13 +14,9 @@ import {
 } from "@/content/tentang";
 import { testimoni } from "@/content/testimoni";
 import { tim, timBagian } from "@/content/tim";
+import { staticPageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "Tentang Kami",
-  description:
-    "Kenali Bangun Cipta: perjalanan, nilai, dan tim arsitek serta insinyur yang membantu Anda membangun dengan tenang.",
-  alternates: { canonical: "/tentang-kami" },
-};
+export const metadata: Metadata = staticPageMetadata("/tentang-kami");
 
 export default function TentangKami() {
   return (

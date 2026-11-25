@@ -2,12 +2,9 @@ import type { Metadata } from "next";
 import { PageHero } from "@/components/layout/page-hero";
 import { TeamGridSection } from "@/components/sections/team-grid-section";
 import { tim } from "@/content/tim";
+import { staticPageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "Tim",
-  description: "Arsitek, insinyur, dan manajer proyek berpengalaman di balik karya Bangun Cipta.",
-  alternates: { canonical: "/tim" },
-};
+export const metadata: Metadata = staticPageMetadata("/tim");
 
 export default function Tim() {
   return (

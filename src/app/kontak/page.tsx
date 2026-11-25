@@ -7,13 +7,9 @@ import { PageHero } from "@/components/layout/page-hero";
 import { Container } from "@/components/shared/container";
 import { siteConfig } from "@/config/site";
 import { kontakHalaman } from "@/content/kontak";
+import { staticPageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "Kontak",
-  description:
-    "Hubungi Bangun Cipta untuk konsultasi desain dan bangun, permintaan penawaran, survei lokasi, atau pertanyaan proyek.",
-  alternates: { canonical: "/kontak" },
-};
+export const metadata: Metadata = staticPageMetadata("/kontak");
 
 const { contact } = siteConfig;
 

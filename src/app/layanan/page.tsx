@@ -12,13 +12,9 @@ import {
 } from "@/content/halaman-layanan";
 import { videoPerkenalan } from "@/content/beranda";
 import { layanan } from "@/content/layanan";
+import { staticPageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "Layanan",
-  description:
-    "Layanan Bangun Cipta: desain arsitektur, konstruksi, desain interior, renovasi, manajemen proyek, dan perizinan bangunan.",
-  alternates: { canonical: "/layanan" },
-};
+export const metadata: Metadata = staticPageMetadata("/layanan");
 
 export default function Layanan() {
   return (

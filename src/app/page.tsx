@@ -29,12 +29,9 @@ import { berita } from "@/content/berita";
 import { layanan } from "@/content/layanan";
 import { proyek } from "@/content/proyek";
 import { testimoni } from "@/content/testimoni";
+import { staticPageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: { absolute: "Bangun Cipta - Arsitek & Kontraktor Rumah, Ruko, dan Gedung" },
-  description: siteConfig.description,
-  alternates: { canonical: "/" },
-};
+export const metadata: Metadata = staticPageMetadata("/");
 
 export default function Beranda() {
   return (

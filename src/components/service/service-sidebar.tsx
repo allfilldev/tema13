@@ -14,7 +14,7 @@ export function ServiceSidebar({ layanan, activeSlug, dokumen = [] }: ServiceSid
   const { contact } = siteConfig;
 
   return (
-    <aside aria-label="Menu layanan" className="-mb-2.5 max-lg:pt-[30px]">
+    <aside aria-label="Menu layanan" className="-mb-2.5 max-lg:pt-[30px] lg:sticky lg:top-24">
       <ServiceMenuWidget
         title="Semua Layanan"
         links={layanan.map((item) => ({ href: `/layanan/${item.slug}`, label: item.judul }))}

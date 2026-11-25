@@ -12,13 +12,13 @@ export function SidebarWidget({ title, className, compact, children }: SidebarWi
   return (
     <section
       className={cn(
-        "relative mb-10 bg-smoke p-10 max-xl:p-[30px] max-lg:p-10",
+        "relative mb-6 bg-smoke p-8 max-xl:p-6 max-lg:p-8",
         compact && "max-md:px-5 max-md:py-[35px]",
         className,
       )}
     >
       {title ? (
-        <WidgetTitle className="mt-[-0.12em] mb-7 max-w-none text-title max-xl:mb-6 max-xl:text-[22px]">
+        <WidgetTitle className="mt-[-0.12em] mb-5 max-w-none text-title max-xl:mb-4 max-xl:text-[22px]">
           {title}
         </WidgetTitle>
       ) : null}

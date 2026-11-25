@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import { PageHero } from "@/components/layout/page-hero";
 import { ProjectDetailsSection } from "@/components/sections/project-details-section";
 import { getProyek, getProyekBersebelahan, proyek } from "@/content/proyek";
+import { pageMetadata } from "@/lib/seo";
 
 export function generateStaticParams() {
   return proyek.map((item) => ({ slug: item.slug }));
@@ -15,12 +16,12 @@ export async function generateMetadata({
   const data = getProyek(slug);
   if (!data) return {};
 
-  return {
+  return pageMetadata({
     title: data.judul,
     description: data.ringkasan,
-    alternates: { canonical: `/proyek/${data.slug}` },
-    openGraph: { title: data.judul, description: data.ringkasan, images: [data.gambarUtama.src] },
-  };
+    path: `/proyek/${data.slug}`,
+    image: data.gambarUtama,
+  });
 }
 
 export default async function HalamanDetailProyek({ params }: PageProps<"/proyek/[slug]">) {

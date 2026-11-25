@@ -26,7 +26,7 @@ export function FaqAccordion({ items, className }: FaqAccordionProps) {
         <AccordionItem
           key={item.tanya}
           value={`faq-${index}`}
-          className="mb-5 overflow-hidden rounded-[4px] border-0 not-last:border-b-0 last:mb-0"
+          className="mb-3 overflow-hidden rounded-[4px] border-0 not-last:border-b-0 last:mb-0"
         >
           <AccordionTrigger className="group/faq min-h-[60px] items-center gap-2.5 rounded-none border-0 bg-smoke py-3 pr-[60px] pl-[30px] font-heading text-[18px] leading-[1.4] font-bold text-title hover:no-underline focus-visible:ring-0 aria-expanded:bg-title aria-expanded:text-white **:data-[slot=accordion-trigger-icon]:hidden!">
             <span className="text-primary">{String(index + 1).padStart(2, "0")}.</span>

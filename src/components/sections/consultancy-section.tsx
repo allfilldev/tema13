@@ -16,6 +16,7 @@ export function ConsultancySection({ data }: ConsultancySectionProps) {
       <div className="relative max-lg:mb-[60px] lg:absolute lg:top-0 lg:left-0 lg:z-0 lg:h-full lg:w-1/2">
         <Image
           src={gambar.src}
+          priority
           alt={gambar.alt}
           width={gambar.lebar}
           height={gambar.tinggi}

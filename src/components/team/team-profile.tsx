@@ -30,7 +30,7 @@ export function TeamProfile({ anggota }: TeamProfileProps) {
             {nama}
           </h2>
           <span className="font-heading text-base font-bold text-primary">{jabatan}</span>
-          <div className="mt-[30px]">
+          <div className="copy-compact mt-5">
             {bio.map((paragraf) => (
               <p key={paragraf}>{paragraf}</p>
             ))}

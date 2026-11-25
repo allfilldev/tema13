@@ -3,13 +3,9 @@ import { PageHero } from "@/components/layout/page-hero";
 import { ProjectFilterGrid } from "@/components/sections/project-filter-grid";
 import { Container } from "@/components/shared/container";
 import { kategoriProyek, proyek } from "@/content/proyek";
+import { staticPageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "Proyek",
-  description:
-    "Studi kasus dan proyek perlindungan yang telah kami kerjakan bersama keluarga, perusahaan, dan pelaku usaha di seluruh Indonesia.",
-  alternates: { canonical: "/proyek" },
-};
+export const metadata: Metadata = staticPageMetadata("/proyek");
 
 export default function HalamanProyek() {
   return (

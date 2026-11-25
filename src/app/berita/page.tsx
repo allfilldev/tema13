@@ -5,13 +5,9 @@ import { BERITA_PER_HALAMAN, FilteredPostList } from "@/components/blog/filtered
 import { PostList } from "@/components/blog/post-list";
 import { PageHero } from "@/components/layout/page-hero";
 import { beritaTerbaru } from "@/content/berita";
+import { staticPageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "Berita",
-  description:
-    "Artikel, tips, dan kabar terbaru seputar desain, biaya, material, dan perizinan bangunan dari tim Bangun Cipta.",
-  alternates: { canonical: "/berita" },
-};
+export const metadata: Metadata = staticPageMetadata("/berita");
 
 const totalHalaman = Math.ceil(beritaTerbaru.length / BERITA_PER_HALAMAN);
 

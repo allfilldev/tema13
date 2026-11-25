@@ -37,7 +37,7 @@ Jika MCP `codebase-memory-mcp` tersedia, gunakan `/codebase-memory` dan tool-nya
 
 ## SEO
 
-SEO, sitemap, robots, llms.txt, dan JSON-LD sudah di-setup; ringkasan dan daftar kerja ada di `docs/seo.md`. Halaman publik baru harus didaftarkan di `sitePages` (`src/config/site.ts`) dan mengekspor `metadata` (title, description, canonical). Jangan memakai `new Date()` di `sitemap.ts` (build gagal dengan `cacheComponents`).
+SEO, sitemap, robots, llms.txt, dan JSON-LD sudah di-setup; ringkasan dan daftar kerja ada di `docs/seo.md`. Halaman publik baru harus didaftarkan di `sitePages` (`src/config/site.ts`) dan mengekspor `metadata` lewat `staticPageMetadata()` / `pageMetadata()` (`src/lib/seo.ts`). Jangan memakai `new Date()` di `sitemap.ts` (build gagal dengan `cacheComponents`).
 
 ## Dokumentasi
 

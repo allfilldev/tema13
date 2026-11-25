@@ -8,14 +8,14 @@ type ArticleBodyProps = {
 
 export function ArticleBody({ blok }: ArticleBodyProps) {
   return (
-    <div className="[&>:last-child]:mb-0">
+    <div className="copy-compact [&>:last-child]:mb-0">
       {blok.map((item, index) => {
         switch (item.jenis) {
           case "paragraf":
             return <p key={index}>{item.teks}</p>;
           case "subjudul":
             return (
-              <h3 key={index} className="mt-[30px] text-2xl max-md:text-[22px]">
+              <h3 key={index} className="mt-5 mb-2.5 text-2xl max-md:text-[22px]">
                 {item.teks}
               </h3>
             );
