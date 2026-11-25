@@ -11,16 +11,17 @@ type SliderArrowProps = {
 };
 
 export function SliderArrow({ direction, label, className }: SliderArrowProps) {
-  const { scrollPrev, scrollNext } = useCarousel();
+  const { scrollPrev, scrollNext, canScrollPrev, canScrollNext } = useCarousel();
   const Icon = direction === "prev" ? ArrowLeft : ArrowRight;
 
   return (
     <button
       type="button"
       aria-label={label ?? (direction === "prev" ? "Slide sebelumnya" : "Slide berikutnya")}
+      disabled={direction === "prev" ? !canScrollPrev : !canScrollNext}
       onClick={direction === "prev" ? scrollPrev : scrollNext}
       className={cn(
-        "z-2 inline-flex size-[60px] items-center justify-center rounded-full border border-title/20 bg-white text-title transition-all duration-400 hover:border-primary hover:bg-primary hover:text-white max-lg:size-10",
+        "z-2 inline-flex size-[60px] items-center justify-center rounded-full border border-title/20 bg-white text-title transition-all duration-400 hover:border-primary hover:bg-primary hover:text-white disabled:pointer-events-none disabled:opacity-40 max-lg:size-10",
         className,
       )}
     >

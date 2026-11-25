@@ -73,7 +73,7 @@ export function PostCard({
   }
 
   return (
-    <article className={cn("group/post transition-all duration-400", className)}>
+    <article className={cn("group/post flex h-full flex-col transition-all duration-400", className)}>
       <div className="relative mb-[-120px] overflow-hidden max-lg:mb-0">
         <Image
           src={gambar.src}
@@ -89,9 +89,9 @@ export function PostCard({
           className="absolute inset-0 bg-black/60 opacity-0 transition-opacity duration-400 group-hover/post:opacity-100"
         />
       </div>
-      <div className="relative z-1 mx-[30px] bg-white px-[30px] py-[25px] shadow-[0_10px_30px_rgb(0_0_0/0.08)] max-lg:mx-0 max-lg:shadow-[0_10px_10px_rgb(0_0_0/0.08)]">
+      <div className="relative z-1 mx-[30px] flex flex-1 flex-col bg-white px-[30px] py-[25px] shadow-[0_10px_30px_rgb(0_0_0/0.08)] max-lg:mx-0 max-lg:shadow-[0_10px_10px_rgb(0_0_0/0.08)]">
         <PostMeta penulis={penulis} tanggal={tanggal} className="mb-[18px]" />
-        <h3 className="mt-[-0.34em] mb-[18px] border-b border-title/10 pb-5 text-[24px] leading-[1.417] font-bold max-xl:text-[20px]">
+        <h3 className="mt-[-0.34em] mb-[18px] flex-1 border-b border-title/10 pb-5 text-[24px] leading-[1.417] font-bold max-xl:text-[20px]">
           <Link
             href={href}
             className="bg-linear-to-l from-primary to-primary bg-[length:0_2px] bg-left-bottom bg-no-repeat text-inherit hover:bg-[length:100%_2px] hover:text-primary"

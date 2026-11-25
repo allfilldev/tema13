@@ -16,17 +16,18 @@ Foto hero (`hero/home3-1..3.jpg`) dipotong ke 1920x1010 dengan ImageMagick. `upd
 | `hero/home3-2.jpg` | 8961146 | Mikael Blomkvist |
 | `hero/home3-3.jpg` | 9514325 | Mathias Reding |
 | `bg/service-5-left.png` | 6615107 | Tima Miroshnichenko |
-| `bg/testimonial-bg4.png` | 7579046 | Kindelmedia |
 | `testimonial/testi_3bg.png` | 8470807 | Thirdman |
 | `testimonial/testi_4.png` | 5583250 | Thirdman |
 | `normal/wcu-thumb-1.png` | 32467382 | Harrun Muhammad |
-| `normal/wcu-thumb-2.png` | 7937356 | Pavel Danilyuk |
+| `normal/wcu-thumb-2.png` | 28196491 | tidak tercatat |
 | `normal/wcu-thumb-3-2.png` | 3862365 | ThisIsEngineering |
 | `normal/wcu-thumb-3.png` | 23496713 | Vitaly Gariev |
 
 `normal/about_4-1.png` dan `about_4-2.png` bukan dari Pexels: dua foto kiriman pengguna (diunduh dari web), dipotong dengan ImageMagick tanpa diperbesar (sumber 615 dan 626 px). `about_4-3.png` tetap foto Pexels 6615200 (Tima Miroshnichenko). Sumber dan lisensi dua foto kiriman belum diverifikasi, jadi ganti dengan foto proyek sendiri atau foto berlisensi sebelum produksi. Dua foto kiriman lain tidak dipakai: satu berukuran 236 px dan satu lagi rompinya memuat logo perusahaan lain.
 
-Nama fotografer untuk 6615107, 6615200, 7579046, dan 7937356 diambil dari hasil pencarian Pexels, bukan dari halaman fotonya.
+Nama fotografer untuk 6615107, 6615200, dan 7937356 diambil dari hasil pencarian Pexels, bukan dari halaman fotonya.
+
+Latar `bg/video-cta.jpg` (bagian ajakan video di beranda) adalah potongan foto Pexels 6894105 (meja marmer putih dengan denah), fotografer tidak tercatat; ditutup lapisan `bg-white/75` dan dipakai dengan teks gelap.
 
 Latar `bg/cta_bg_5.png`, `bg/service-bg-5.png`, `breadcumb/breadcrumb-bg.png`, `normal/appointment-form-thumb.png`, dan `widget/widget_banner.png` adalah potongan dari foto hero di atas.
 
@@ -97,4 +98,4 @@ Foto ruko (`portfolio_*_2`) adalah deretan bangunan komersial bergaya klasik, bu
 
 - `icon/service_icon_1_*.svg` (putih) dan `icon/service_icon_4_*.svg` (biru) dibuat dari ikon `lucide-react` (PencilRuler, HardHat, Sofa, PaintRoller, ClipboardList, FileCheck), menggantikan ikon asuransi bawaan template.
 - `brand/brand1-*.png` adalah logo teks netral untuk pemasok fiktif; ganti dengan logo mitra asli yang sudah berizin.
-- Logo situs dirender oleh `src/components/shared/site-logo.tsx` (ikon lucide `Building2` dan `siteConfig.name`), bukan file SVG.
+- Logo situs dirender oleh `src/components/shared/site-logo.tsx`: ikon putih tanpa latar `img/logo/mark-white.png` (raster, dari `Logo Arsitektur Putih Minimalis.png` kiriman pengguna, efek cahayanya dibuang lewat ambang alpha, bukan SVG) ditambah teks asli `siteConfig.name` untuk SEO. `src/app/favicon.ico` dibuat dari ikon aplikasi biru pada file yang sama.

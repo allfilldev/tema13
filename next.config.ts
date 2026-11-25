@@ -5,6 +5,7 @@ const nextConfig: NextConfig = {
     agentFeedback: true,
     agentUpgrade: "security",
   },
+  images: { qualities: [75, 90] },
   cacheComponents: true,
   partialPrefetching: true,
   turbopack: {

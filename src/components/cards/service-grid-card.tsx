@@ -23,15 +23,15 @@ export function ServiceGridCard({
   return (
     <article
       className={cn(
-        "group/service relative z-1 flex overflow-hidden bg-smoke p-10 transition-all duration-400 hover:bg-primary max-xl:block max-md:text-center max-[375px]:p-[30px]",
+        "group/service relative z-1 flex overflow-hidden bg-smoke p-6 transition-all duration-400 hover:bg-primary max-xl:block max-md:text-center max-[375px]:p-5",
         className,
       )}
     >
-      <div className="mr-[30px] inline-block flex-none transition-all duration-400 group-hover/service:brightness-[999] group-hover/service:rotate-y-180 max-xl:mr-0 max-xl:mb-[25px]">
+      <div className="mr-5 inline-block flex-none transition-all duration-400 group-hover/service:brightness-[999] group-hover/service:rotate-y-180 max-xl:mr-0 max-xl:mb-4">
         <Image src={ikon} alt="" width={75} height={76} className="h-auto w-auto" />
       </div>
       <div>
-        <h3 className="h4">
+        <h3 className="h4 mb-2">
           <Link
             href={href}
             className="bg-linear-to-l from-white to-white bg-[length:0_2px] bg-left-bottom bg-no-repeat text-title hover:bg-[length:100%_2px] group-hover/service:text-white"
@@ -44,7 +44,7 @@ export function ServiceGridCard({
         </p>
         <HalfLineLink
           href={href}
-          className="mt-[35px] group-hover/service:text-white group-hover/service:before:bg-white"
+          className="mt-5 group-hover/service:text-white group-hover/service:before:bg-white"
         >
           {teksTombol}
         </HalfLineLink>

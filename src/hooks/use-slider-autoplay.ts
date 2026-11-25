@@ -12,7 +12,7 @@ export function useSliderAutoplay(api: CarouselApi, delay: number | false) {
     const stop = () => window.clearTimeout(timer);
     const start = () => {
       stop();
-      timer = window.setTimeout(() => api.scrollNext(), delay);
+      timer = window.setTimeout(() => (api.canScrollNext() ? api.scrollNext() : api.scrollTo(0)), delay);
     };
 
     api.on("select", start);

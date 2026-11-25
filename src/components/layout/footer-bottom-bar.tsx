@@ -5,7 +5,7 @@ import { siteConfig } from "@/config/site";
 
 export function FooterBottomBar({ legalLinks }: { legalLinks: FooterLink[] }) {
   return (
-    <div className="bg-black py-[25px]">
+    <div className="bg-black py-4">
       <Container>
         <div className="-mx-3 flex flex-wrap items-center justify-between gap-y-2 max-md:justify-center">
           <p className="mb-0 px-3 text-center text-light">

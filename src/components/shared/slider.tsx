@@ -74,7 +74,7 @@ export function Slider({
         <CarouselContent
           className={cn(
             "cursor-grab active:cursor-grabbing",
-            vertical ? "mt-0" : "ml-0",
+            vertical ? "mt-0 h-full" : "ml-0",
             contentClassName,
           )}
         >
@@ -84,7 +84,7 @@ export function Slider({
               data-offset={(index - selected + total) % total}
               className={cn(
                 "group/slide",
-                vertical ? "pt-0" : "pl-0",
+                vertical ? "basis-auto pt-0" : "pl-0",
                 itemClassName,
               )}
             >

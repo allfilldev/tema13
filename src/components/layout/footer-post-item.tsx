@@ -4,7 +4,7 @@ import type { FooterPost } from "@/components/layout/site-footer";
 
 export function FooterPostItem({ post }: { post: FooterPost }) {
   return (
-    <div className="group -mt-[0.3em] mb-7 flex max-w-[300px] items-center last:mb-0">
+    <div className="group -mt-[0.3em] mb-5 flex max-w-[300px] items-center last:mb-0">
       <Link
         href={post.href}
         tabIndex={-1}

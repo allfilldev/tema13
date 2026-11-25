@@ -2,7 +2,6 @@ import { mainNav } from "@/config/site";
 import { FooterBottomBar } from "@/components/layout/footer-bottom-bar";
 import { FooterContactList } from "@/components/layout/footer-contact-list";
 import { FooterPostItem } from "@/components/layout/footer-post-item";
-import { NewsletterForm } from "@/components/layout/newsletter-form";
 import { Container } from "@/components/shared/container";
 import { SiteLogo } from "@/components/shared/site-logo";
 import { WidgetNavMenu } from "@/components/shared/widget-nav-menu";
@@ -44,27 +43,12 @@ export function SiteFooter({
 }: SiteFooterProps) {
   return (
     <footer className="relative z-[2] bg-title bg-[url(/img/bg/footer_bg_4.png)] bg-cover bg-center bg-no-repeat">
-      <Container>
-        <div className="border-b border-white/10 py-[60px]">
-          <div className="-mx-3 flex flex-wrap items-center justify-between">
-            <div className="mb-10 w-full px-3 text-center lg:mb-0 lg:w-5/12 lg:text-left xl:w-4/12">
-              <h3 className="mb-0 text-white">
-                Berlangganan Newsletter Kami, Dapatkan Kabar Terbaru
-              </h3>
-            </div>
-            <div className="w-full px-3 lg:w-1/2">
-              <NewsletterForm />
-            </div>
-          </div>
-        </div>
-      </Container>
-
-      <div className="pt-20 pb-[47px] max-lg:pb-[30px]">
+      <div className="pt-12 pb-4 max-lg:pb-3">
         <Container>
           <div className="-mx-3 flex flex-wrap justify-between">
             <div className="w-full px-3 md:w-1/2 xl:w-1/4">
-              <div className="mb-[50px]">
-                <div className="mb-[34px]">
+              <div className="mb-8">
+                <div className="mb-5">
                   <SiteLogo />
                 </div>
                 <p className="-mt-[0.5em] mb-5 border-b border-white/10 pb-5 text-white/80">
@@ -75,26 +59,26 @@ export function SiteFooter({
             </div>
 
             <div className="w-full px-3 md:w-1/2 xl:w-auto">
-              <div className="mb-[50px] min-w-[126px]">
-                <WidgetTitle>Perusahaan</WidgetTitle>
+              <div className="mb-8 min-w-[126px]">
+                <WidgetTitle className="mb-6">Perusahaan</WidgetTitle>
                 <nav aria-label="Tautan perusahaan">
-                  <WidgetNavMenu links={companyLinks} />
+                  <WidgetNavMenu links={companyLinks} linkClassName="mb-3 xl:mb-3.5" />
                 </nav>
               </div>
             </div>
 
             <div className="w-full px-3 md:w-1/2 xl:w-1/6">
-              <div className="mb-[50px] min-w-[126px]">
-                <WidgetTitle>Layanan</WidgetTitle>
+              <div className="mb-8 min-w-[126px]">
+                <WidgetTitle className="mb-6">Layanan</WidgetTitle>
                 <nav aria-label="Tautan layanan">
-                  <WidgetNavMenu links={services} />
+                  <WidgetNavMenu links={services} linkClassName="mb-3 xl:mb-3.5" />
                 </nav>
               </div>
             </div>
 
             <div className="w-full px-3 md:w-1/2 xl:w-1/4">
-              <div className="mb-[50px]">
-                <WidgetTitle>Postingan Terbaru</WidgetTitle>
+              <div className="mb-8">
+                <WidgetTitle className="mb-6">Postingan Terbaru</WidgetTitle>
                 <div>
                   {recentPosts.map((post) => (
                     <FooterPostItem key={post.href} post={post} />

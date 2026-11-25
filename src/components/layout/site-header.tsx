@@ -21,7 +21,7 @@ export function SiteHeader({
       <StickyHeader>
         <Container className="flex items-stretch justify-between">
           <div className="relative flex items-center border-r-[5px] border-white bg-primary py-[14px] before:absolute before:inset-y-0 before:right-full before:w-screen before:translate-x-px before:bg-primary before:content-[''] pr-[60px] pl-0 max-md:pr-[15px]">
-            <SiteLogo variant="white" />
+            <SiteLogo />
           </div>
 
           <div className="relative isolate flex flex-1 items-center justify-between border-l-[5px] border-white pl-[15px] before:absolute before:inset-y-0 before:left-0 before:-z-10 before:w-screen before:bg-white/10 before:content-[''] xl:pl-[30px]">

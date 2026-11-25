@@ -19,7 +19,7 @@ export function WhyUsSection({ data }: WhyUsSectionProps) {
     <section className="space-section">
       <Container>
         <div className="grid grid-cols-12 gap-x-6">
-          <div className="relative z-2 col-span-12 h-full max-lg:mb-10 lg:col-span-6 xl:col-span-7">
+          <div className="relative z-2 col-span-12 h-full max-lg:mb-10 lg:col-span-6">
             <div
               aria-hidden="true"
               className="absolute -top-[63px] -left-[125px] -z-1 hidden animate-spin-slow xl:block"
@@ -35,24 +35,24 @@ export function WhyUsSection({ data }: WhyUsSectionProps) {
               className="relative h-full max-w-full object-cover"
             />
           </div>
-          <div className="col-span-12 lg:col-span-6 xl:col-span-5">
+          <div className="col-span-12 lg:col-span-6">
             <SectionTitle
               subtitle={data.subjudul}
               title={data.judul}
-              className="mb-[30px] max-lg:mb-[30px]"
+              className="mb-5 max-lg:mb-5"
             />
-            <p className="-mt-[0.65rem] mb-[30px]">{data.paragraf}</p>
-            <div className="bg-[url('/img/bg/wcu-skill-wrap-bg.png')] bg-cover bg-center bg-no-repeat px-[30px] pt-[37px] pb-[35px]">
+            <p className="-mt-[0.65rem] mb-5">{data.paragraf}</p>
+            <div className="bg-[url('/img/bg/wcu-skill-wrap-bg.png')] bg-cover bg-center bg-no-repeat px-6 pt-6 pb-6">
               {data.keterampilan.map((item) => (
                 <SkillBar
                   key={item.label}
                   label={item.label}
                   value={item.nilai}
-                  className="mb-[44px] last:mb-0"
+                  className="mb-8 last:mb-0"
                 />
               ))}
             </div>
-            <div className="mt-[50px] flex flex-wrap items-center gap-x-[35px] gap-y-5">
+            <div className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-4">
               <Button asChild variant="theme" size="th">
                 <Link href={data.tombol.href}>
                   {data.tombol.label}

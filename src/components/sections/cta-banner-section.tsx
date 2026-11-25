@@ -22,8 +22,8 @@ export function CtaBannerSection({
 }: CtaBannerSectionProps) {
   return (
     <Container>
-      <div className="relative z-3 mt-[-100px] translate-y-1/2 bg-primary bg-[url('/img/bg/cta_bg_4.png')] bg-cover bg-center bg-no-repeat p-[60px] max-lg:text-center">
-        <div className="flex flex-col items-center gap-y-12 lg:flex-row lg:justify-between">
+      <div className="relative z-3 mt-[-100px] translate-y-1/2 bg-primary bg-[url('/img/bg/cta_bg_4.png')] bg-cover bg-center bg-no-repeat p-10 max-lg:text-center">
+        <div className="flex flex-col items-center gap-y-6 lg:flex-row lg:justify-between">
           <a
             href={teleponHref}
             aria-label={`Telepon ${telepon}`}
@@ -37,12 +37,12 @@ export function CtaBannerSection({
             />
           </a>
           <div className="lg:order-1">
-            <h3 className="mb-2.5 font-semibold">
+            <h3 className="mb-1 text-[32px] leading-[1.2] font-semibold max-sm:text-[28px]">
               <a href={teleponHref} className="text-white">
                 {telepon}
               </a>
             </h3>
-            <h5 className="mb-0 font-medium">
+            <h5 className="mb-0 text-[20px] leading-[1.3] font-medium">
               <a href={emailHref} className="text-white">
                 {email}
               </a>

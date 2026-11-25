@@ -14,19 +14,6 @@ const teksHero =
 
 export const heroSlides: HeroSlideData[] = [
   {
-    subjudul: "Arsitek & Kontraktor",
-    judul: ["Rumah Impian", "Dibangun dengan Teliti"],
-    teks: teksHero,
-    gambar: {
-      src: "/img/hero/home3-1.jpg",
-      lebar: 1920,
-      tinggi: 1010,
-      alt: "Rumah tinggal modern tropis dua lantai saat senja",
-    },
-    tombolUtama: { label: "Pelajari Selengkapnya", href: "/tentang-kami" },
-    tombolKedua: { label: "Minta Penawaran", href: "/kontak" },
-  },
-  {
     subjudul: "Desain dan Bangun Terpadu",
     judul: ["Satu Tim", "dari Gambar sampai Serah Terima"],
     teks: teksHero,
@@ -48,6 +35,19 @@ export const heroSlides: HeroSlideData[] = [
       lebar: 1920,
       tinggi: 1010,
       alt: "Gedung bertingkat berfasad kaca dengan crane konstruksi",
+    },
+    tombolUtama: { label: "Pelajari Selengkapnya", href: "/tentang-kami" },
+    tombolKedua: { label: "Minta Penawaran", href: "/kontak" },
+  },
+  {
+    subjudul: "Arsitek & Kontraktor",
+    judul: ["Rumah Impian", "Dibangun dengan Teliti"],
+    teks: teksHero,
+    gambar: {
+      src: "/img/hero/home3-1.jpg",
+      lebar: 1920,
+      tinggi: 1010,
+      alt: "Rumah tinggal modern tropis dua lantai saat senja",
     },
     tombolUtama: { label: "Pelajari Selengkapnya", href: "/tentang-kami" },
     tombolKedua: { label: "Minta Penawaran", href: "/kontak" },
@@ -162,7 +162,7 @@ export const mengapaKami = {
     src: "/img/normal/wcu-thumb-2.png",
     lebar: 680,
     tinggi: 573,
-    alt: "Insinyur menjelaskan rencana kepada klien di lokasi proyek",
+    alt: "Pengawas proyek mencatat kemajuan pekerjaan di lokasi bangunan",
   } satisfies Gambar,
   bentuk: {
     src: "/img/shape/wcu-thumb-2-shape.png",
@@ -204,12 +204,6 @@ export const testimoniBagian = {
   judul: "Kata Klien tentang Hasil Kerja Kami",
   paragraf:
     "Cerita nyata dari klien yang bangunannya sudah selesai dan dipakai, dengan proses yang transparan dan pendampingan yang ramah.",
-  gambar: {
-    src: "/img/bg/testimonial-bg4.png",
-    lebar: 925,
-    tinggi: 729,
-    alt: "Pasangan klien di depan rumah barunya",
-  } satisfies Gambar,
   gambarKiri: {
     src: "/img/testimonial/testi_4.png",
     lebar: 520,

@@ -12,8 +12,8 @@ type TestimonialCardProps = {
 
 export function TestimonialCard({ nama, jabatan, kutipan, foto, className }: TestimonialCardProps) {
   return (
-    <div className={cn("pl-[60px] max-xl:bg-white max-xl:px-[60px] max-lg:px-[30px]", className)}>
-      <div className="flex gap-10 border-b border-title/10 pt-[30px] pb-[22px] group-data-[offset=2]/slide:border-b-0 max-sm:block max-sm:border-b-0">
+    <div className={cn("px-10 max-xl:bg-white max-xl:px-10 max-lg:px-6", className)}>
+      <div className="flex gap-6 border-b border-title/10 pt-5 pb-4 group-data-[offset=2]/slide:border-b-0 max-sm:block max-sm:border-b-0">
         <div className="shrink-0 max-sm:mb-5">
           <Image
             src={foto.src}
@@ -24,7 +24,7 @@ export function TestimonialCard({ nama, jabatan, kutipan, foto, className }: Tes
           />
         </div>
         <div>
-          <p className="mb-5 text-[18px] leading-[30px] font-normal text-title max-lg:max-w-[450px] max-sm:text-base max-sm:leading-[inherit]">
+          <p className="mb-3 text-[17px] leading-[26px] font-normal text-title max-lg:max-w-[450px] max-sm:text-base max-sm:leading-[inherit]">
             {kutipan}
           </p>
           <div className="flex justify-between max-[375px]:items-center">

@@ -15,7 +15,7 @@ Situs ini adalah port template HTML "Insurax - Insurance Company" (folder `insur
 - **Halaman dibuang**: Home 1/2 (duplikat Beranda), Appointment (dilebur ke form Kontak), Pricing, Typography.
 - **Gambar raster** di template hanyalah placeholder abu-abu berukuran tertulis; ganti dengan foto asli di `public/img` (nama file sama) atau ubah path di `src/content/`.
 - **Hero**: foto penuh satu hero (`HeroSlide`) diberi `hero_overlay_7.png` (sudah dibiru) dan lapisan `bg-title/35`, sehingga foto tampak samar di latar gelap. Template aslinya memotong foto dengan `mask-image` lengkung; itu dibuang karena tampak janggal.
-- **Form (kontak, newsletter, tim)** belum mengirim apa pun; belum ada keputusan backend/email.
+- **Form (kontak, tim)** belum mengirim apa pun; belum ada keputusan backend/email.
 
 ## Struktur
 
