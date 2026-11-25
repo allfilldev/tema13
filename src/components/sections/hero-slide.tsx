@@ -12,7 +12,7 @@ type HeroSlideProps = {
 };
 
 const judulClass =
-  "block text-[64px] leading-[1.15] max-[1500px]:text-[56px] font-semibold text-white max-xl:text-[48px] max-md:text-[40px] max-sm:text-[30px] max-sm:leading-[1.2] max-[330px]:text-[26px] group-data-[active=true]/slide:animate-slide-in-down";
+  "block text-[64px] leading-none max-[1500px]:text-[56px] font-semibold text-white max-xl:text-[48px] max-md:text-[40px] max-sm:text-[30px] max-sm:leading-[1.1] max-[330px]:text-[26px] group-data-[active=true]/slide:animate-slide-in-down";
 
 export function HeroSlide({ slide, utama = false }: HeroSlideProps) {
   const Heading = utama ? "h1" : "h2";

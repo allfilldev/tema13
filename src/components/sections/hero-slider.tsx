@@ -2,6 +2,7 @@
 
 import { ArrowLeft, ArrowRight } from "lucide-react";
 import { Children, useEffect, useState } from "react";
+import { Container } from "@/components/shared/container";
 import { cn } from "@/lib/utils";
 
 type HeroSliderProps = {
@@ -57,13 +58,17 @@ export function HeroSlider({ children, label, autoplay = 8000 }: HeroSliderProps
           </div>
         ))}
       </div>
-      <div className="absolute top-1/2 left-[90px] z-3 hidden w-[60px] -translate-y-1/2 flex-col xl:flex">
-        <button type="button" aria-label="Slide sebelumnya" className={arrowClass} onClick={() => go(-1)}>
-          <ArrowLeft aria-hidden="true" className="size-5" />
-        </button>
-        <button type="button" aria-label="Slide berikutnya" className={arrowClass} onClick={() => go(1)}>
-          <ArrowRight aria-hidden="true" className="size-5" />
-        </button>
+      <div className="pointer-events-none absolute inset-0 z-3 hidden xl:block">
+        <Container className="flex h-full items-center">
+          <div className="pointer-events-auto flex w-[60px] flex-col">
+            <button type="button" aria-label="Slide sebelumnya" className={arrowClass} onClick={() => go(-1)}>
+              <ArrowLeft aria-hidden="true" className="size-5" />
+            </button>
+            <button type="button" aria-label="Slide berikutnya" className={arrowClass} onClick={() => go(1)}>
+              <ArrowRight aria-hidden="true" className="size-5" />
+            </button>
+          </div>
+        </Container>
       </div>
     </div>
   );

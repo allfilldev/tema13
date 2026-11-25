@@ -25,7 +25,7 @@ export function SectionTitle({
   return (
     <div
       className={cn(
-        "relative z-2 mb-12 max-lg:mb-[38px]",
+        "relative z-2 mb-8 max-lg:mb-6",
         align === "center" && "text-center",
         className,
       )}
@@ -33,7 +33,7 @@ export function SectionTitle({
       {subtitle ? (
         <span
           className={cn(
-            "relative mb-[23px] inline-block rounded-[17px] py-[3px] pr-[15px] pl-7 font-heading text-sm font-bold uppercase text-primary after:absolute after:top-1/2 after:left-[15px] after:size-2 after:-translate-y-1/2 after:rounded-full after:bg-primary after:content-['']",
+            "relative mb-4 inline-block rounded-[17px] py-[3px] pr-[15px] pl-7 font-heading text-sm font-bold uppercase text-primary after:absolute after:top-1/2 after:left-[15px] after:size-2 after:-translate-y-1/2 after:rounded-full after:bg-primary after:content-['']",
             subtitleStyle === "solid"
               ? "bg-primary/10"
               : "border border-primary/75 bg-transparent py-0.5",
@@ -45,7 +45,7 @@ export function SectionTitle({
       ) : null}
       <h2
         className={cn(
-          "-mt-[0.23em] mb-[15px] text-[45px] leading-[1.227] font-extrabold max-xl:text-[40px] max-md:text-[34px] max-sm:text-[30px]",
+          "-mt-[0.23em] mb-3 text-[40px] leading-[1.05] font-extrabold max-xl:text-[36px] max-md:text-[34px] max-sm:text-[30px]",
           light && "text-white",
           titleClassName,
         )}

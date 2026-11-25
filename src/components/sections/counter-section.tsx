@@ -10,7 +10,7 @@ export function CounterSection({ items }: CounterSectionProps) {
   return (
     <section aria-label="Statistik Bangun Cipta">
       <Container>
-        <div className="border-t border-title/15 py-20 max-xl:text-center">
+        <div className="border-t border-title/15 py-12 max-xl:text-center">
           <div className="grid grid-cols-1 gap-x-6 gap-y-10 sm:grid-cols-2 xl:flex xl:justify-between">
             {items.map((item) => (
               <div

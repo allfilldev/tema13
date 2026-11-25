@@ -12,7 +12,7 @@ export function Checklist({ items, className }: ChecklistProps) {
       {items.map((item) => (
         <li
           key={item}
-          className="mb-[15px] flex font-heading text-[18px] font-semibold text-title last:mb-0"
+          className="mb-2.5 flex font-heading text-base font-semibold text-title last:mb-0"
         >
           <CircleCheck
             aria-hidden="true"

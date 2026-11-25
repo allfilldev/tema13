@@ -85,13 +85,13 @@ export const tentang = {
     src: "/img/normal/about_4-1.png",
     lebar: 501,
     tinggi: 570,
-    alt: "Arsitek Bangun Cipta meninjau bangunan di lokasi",
+    alt: "Dua insinyur mendiskusikan denah di lokasi proyek",
   } satisfies Gambar,
   gambar2: {
     src: "/img/normal/about_4-2.png",
     lebar: 350,
     tinggi: 407,
-    alt: "Tim Bangun Cipta berdiskusi di atas gambar rencana",
+    alt: "Pekerja proyek membaca denah bangunan dari lantai atas",
   } satisfies Gambar,
   gambarKecil: {
     src: "/img/normal/about_4-3.png",
@@ -115,7 +115,7 @@ export const statistik: StatistikData[] = [
   },
   {
     ikon: { src: "/img/icon/counter-icon-2-2.svg", lebar: 50, tinggi: 50, alt: "" },
-    nilai: 280,
+    nilai: 315,
     label: "Klien Puas",
   },
   {

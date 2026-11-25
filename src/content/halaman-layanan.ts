@@ -59,7 +59,7 @@ export const statistikLayanan: StatistikLatar[] = [
   },
   {
     ikon: { src: "/img/icon/counter-icon-2.svg", lebar: 50, tinggi: 50, alt: "" },
-    nilai: 280,
+    nilai: 315,
     label: "Klien Puas",
   },
   {

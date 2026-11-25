@@ -21,8 +21,8 @@ export function AboutSection({ data, video }: AboutSectionProps) {
     <section className="space-section overflow-hidden">
       <Container>
         <div className="grid grid-cols-12 items-center justify-between gap-x-6">
-          <div className="col-span-12 max-lg:mb-10 lg:col-span-6 2xl:col-span-7">
-            <div className="relative z-2 inline-block pr-[201px] pb-[58px] max-xl:pr-[50px] max-xl:pb-[230px] max-lg:block max-lg:pb-[50px] max-md:pb-[200px]">
+          <div className="col-span-12 max-lg:mb-10 lg:col-span-6">
+            <div className="relative z-2 inline-block pr-37.5 pb-10 max-xl:pr-12.5 max-xl:pb-57.5 max-lg:block max-lg:pb-12.5 max-md:pb-50">
               <div className="relative inline-block after:absolute after:top-[30px] after:-right-10 after:h-[190px] after:w-2.5 after:animate-jump after:bg-primary after:content-['']">
                 <Image
                   src={gambar1.src}
@@ -57,13 +57,13 @@ export function AboutSection({ data, video }: AboutSectionProps) {
               </div>
             </div>
           </div>
-          <div className="col-span-12 lg:col-span-6 2xl:col-span-5">
+          <div className="col-span-12 lg:col-span-6">
             <SectionTitle
               subtitle={data.subjudul}
               title={data.judul}
-              className="mb-[30px] max-lg:mb-[30px]"
+              className="mb-5 max-lg:mb-5"
             />
-            <p className="-mt-1 mb-[30px]">{data.paragraf}</p>
+            <p className="-mt-1 mb-5">{data.paragraf}</p>
             <div className="flex flex-wrap items-center gap-x-6 min-[1399px]:gap-x-[30px]">
               <div className="max-sm:mb-6 max-sm:w-full">
                 <Image
@@ -80,9 +80,9 @@ export function AboutSection({ data, video }: AboutSectionProps) {
             <SkillBar
               label={data.keterampilan.label}
               value={data.keterampilan.nilai}
-              className="mt-[30px]"
+              className="mt-5"
             />
-            <div className="mt-[50px] flex flex-wrap items-center gap-x-[35px] gap-y-5">
+            <div className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-4">
               <Button asChild variant="theme" size="th">
                 <Link href={data.tombol.href}>
                   {data.tombol.label}

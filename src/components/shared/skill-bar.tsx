@@ -9,7 +9,7 @@ type SkillBarProps = {
 
 export function SkillBar({ label, value, className }: SkillBarProps) {
   return (
-    <div className={cn("mb-[45px]", className)}>
+    <div className={cn("mb-8", className)}>
       <h5 className="mb-2.5 font-heading text-[18px] leading-7 font-bold">
         {label}
       </h5>

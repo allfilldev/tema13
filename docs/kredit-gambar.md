@@ -19,13 +19,12 @@ Foto hero (`hero/home3-1..3.jpg`) dipotong ke 1920x1010 dengan ImageMagick. `upd
 | `bg/testimonial-bg4.png` | 7579046 | Kindelmedia |
 | `testimonial/testi_3bg.png` | 8470807 | Thirdman |
 | `testimonial/testi_4.png` | 5583250 | Thirdman |
-| `normal/about_4-1.png` | 9405517 | Gerzon Piñata |
-| `normal/about_4-2.png` | 6285152 | Gustavo Fring |
-| `normal/about_4-3.png` | 6615200 | Tima Miroshnichenko |
 | `normal/wcu-thumb-1.png` | 32467382 | Harrun Muhammad |
 | `normal/wcu-thumb-2.png` | 7937356 | Pavel Danilyuk |
 | `normal/wcu-thumb-3-2.png` | 3862365 | ThisIsEngineering |
 | `normal/wcu-thumb-3.png` | 23496713 | Vitaly Gariev |
+
+`normal/about_4-1.png` dan `about_4-2.png` bukan dari Pexels: dua foto kiriman pengguna (diunduh dari web), dipotong dengan ImageMagick tanpa diperbesar (sumber 615 dan 626 px). `about_4-3.png` tetap foto Pexels 6615200 (Tima Miroshnichenko). Sumber dan lisensi dua foto kiriman belum diverifikasi, jadi ganti dengan foto proyek sendiri atau foto berlisensi sebelum produksi. Dua foto kiriman lain tidak dipakai: satu berukuran 236 px dan satu lagi rompinya memuat logo perusahaan lain.
 
 Nama fotografer untuk 6615107, 6615200, 7579046, dan 7937356 diambil dari hasil pencarian Pexels, bukan dari halaman fotonya.
 

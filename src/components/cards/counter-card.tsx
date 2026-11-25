@@ -13,12 +13,12 @@ type CounterCardProps = {
 
 export function CounterCard({ ikon, nilai, label, akhiran = "+", className }: CounterCardProps) {
   return (
-    <div className={cn("group/counter flex gap-[30px] max-xl:inline-flex max-xl:text-left", className)}>
+    <div className={cn("group/counter flex gap-5 max-xl:inline-flex max-xl:text-left", className)}>
       <div className="transition-all duration-400 group-hover/counter:rotate-y-180">
         <Image src={ikon.src} alt={ikon.alt} width={ikon.lebar} height={ikon.tinggi} />
       </div>
       <div>
-        <h2 className="mt-[-0.25em] mb-[5px] text-[45px] leading-[55px] font-extrabold">
+        <h2 className="mt-[-0.25em] mb-[5px] text-[40px] leading-[48px] font-extrabold">
           <CounterNumber value={nilai} />
           {akhiran}
         </h2>
